@@ -16,7 +16,3 @@ local.properties
 
 # Project exclude paths
 /.kotlin/
-/app/
-/gradle/
-/iosApp/
-/shared/
